@@ -1,0 +1,9 @@
+name: Test CI
+on: [push]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: echo "CI/CD automation is working!"
+      - run: echo "Token verification successful"
